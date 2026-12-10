@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE GROOVE INKOMO | Urban & Streetwear</title>
+<title>THE GROOVE INKOMO | Elukwatini Streetwear</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fff;color:#111}
+body{background:#fff;color:#111;padding-bottom:70px}
 header{background:#000;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
 header b{font-size:20px;letter-spacing:1px}
 header b span{color:#e11d2e}
@@ -41,9 +41,30 @@ header a{color:#fff;text-decoration:none;font-size:13px;border:1px solid #fff;pa
 .girls img{width:100%;height:280px;object-fit:cover;display:block}
 .girls div{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff}
 footer{background:#000;color:#fff;padding:24px 16px;text-align:center}
-footer a{color:#fff}
 .cart-bar{position:fixed;bottom:0;left:0;right:0;background:#000;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:20}
 .cart-bar button{background:#25D366;color:#fff;border:none;padding:10px 16px;border-radius:20px;font-weight:bold}
+/* CART PAGE */
+.cart-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.6);z-index:100;display:none}
+.cart-page{position:fixed;top:0;right:0;width:100%;max-width:420px;height:100%;background:#fff;z-index:101;transform:translateX(100%);transition:.3s;overflow-y:auto;padding-bottom:20px}
+.cart-page.open{transform:translateX(0)}
+.cart-head{background:#000;color:#fff;padding:16px;display:flex;justify-content:space-between;align-items:center}
+.cart-head button{background:#fff;color:#000;border:none;padding:6px 12px;border-radius:20px;font-weight:bold}
+.cart-item{display:flex;gap:12px;padding:14px 16px;border-bottom:1px solid #eee;align-items:center}
+.cart-item img{width:60px;height:60px;object-fit:cover;border-radius:10px}
+.cart-item-info{flex:1}
+.cart-item-info b{font-size:14px}
+.cart-item-info p{font-size:12px;color:#666}
+.qty{display:flex;gap:8px;align-items:center;margin-top:6px}
+.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #ddd;background:#f5f5f5;font-weight:bold}
+.remove{color:#e11d2e;font-size:12px;background:none;border:none;text-decoration:underline}
+.cart-empty{text-align:center;padding:40px 20px;color:#666}
+.cart-empty div{font-size:40px}
+.cart-footer{padding:16px;border-top:1px solid #eee}
+.total-row{display:flex;justify-content:space-between;margin:6px 0;font-size:14px}
+.total-row.big{font-size:18px;font-weight:bold}
+.checkout-btn{width:100%;background:#25D366;color:#fff;border:none;padding:14px;border-radius:30px;font-weight:bold;font-size:16px;margin-top:10px}
+.clear-btn{width:100%;background:#fff;color:#000;border:1px solid #ddd;padding:10px;border-radius:30px;margin-top:8px}
+.input{width:100%;padding:12px;border:1px solid #ddd;border-radius:12px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -71,32 +92,37 @@ footer a{color:#fff}
 
 <div class="card">
 <img src="black-bull.jpg">
-<div class="card-body"><h3>Big Bull Tee - Black</h3><p>Best Seller • 553 Likes on TikTok</p><div class="price">R400</div><button class="add" onclick="add('Big Bull Tee - Black - R400')">ADD TO CART</button></div>
+<div class="card-body"><h3>Big Bull Tee - Black</h3><p>Best Seller</p><div class="price">R400</div><button class="add" onclick="addToCart('Big Bull Tee - Black',400,'black-bull.jpg')">ADD TO CART</button></div>
 </div>
 
 <div class="card">
 <img src="tee-3.jpg">
-<div class="card-body"><h3>New Design Tee</h3><p>Navy / Black / White • Small Bull Logo</p><div class="price">R280 <s>R350</s></div><button class="add" onclick="add('New Design Tee - R280')">ADD TO CART</button></div>
+<div class="card-body"><h3>New Design Tee</h3><p>Navy / Black / White</p><div class="price">R280 <s>R350</s></div><button class="add" onclick="addToCart('New Design Tee',280,'tee-3.jpg')">ADD TO CART</button></div>
 </div>
 
 <div class="card">
 <img src="golf.jpg">
-<div class="card-body"><h3>Golf T-Shirt - Premium</h3><p>Brown • All-Over Print • Limited</p><div class="price">R1200</div><button class="add" onclick="add('Golf T-Shirt Premium - R1200')">ADD TO CART</button></div>
+<div class="card-body"><h3>Golf T-Shirt - Premium</h3><p>Brown • Limited</p><div class="price">R1200</div><button class="add" onclick="addToCart('Golf T-Shirt Premium',1200,'golf.jpg')">ADD TO CART</button></div>
 </div>
 
 <div class="card">
 <img src="caps.jpg">
-<div class="card-body"><h3>Groove Cap</h3><p>White / Red / Blue • Bull Logo</p><div class="price">R150</div><button class="add" onclick="add('Groove Cap - R150')">ADD TO CART</button></div>
+<div class="card-body"><h3>Groove Cap</h3><p>White / Red / Blue</p><div class="price">R150</div><button class="add" onclick="addToCart('Groove Cap',150,'caps.jpg')">ADD TO CART</button></div>
 </div>
 
 <div class="card">
 <img src="purple.jpg">
-<div class="card-body"><h3>The Groove In Tee - Purple</h3><p>Worn in Elukwatini • Unisex</p><div class="price">R300</div><button class="add" onclick="add('Purple Tee - R300')">ADD TO CART</button></div>
+<div class="card-body"><h3>The Groove In Tee - Purple</h3><p>Unisex</p><div class="price">R300</div><button class="add" onclick="addToCart('Purple Tee',300,'purple.jpg')">ADD TO CART</button></div>
 </div>
 
 <div class="card">
 <img src="girls.jpg">
-<div class="card-body"><h3>The Groove In Tee - Pink / Red</h3><p>For Her • R300</p><div class="price">R300</div><button class="add" onclick="add('Girls Tee Pink/Red - R300')">ADD TO CART</button></div>
+<div class="card-body"><h3>The Groove In Tee - Pink / Red</h3><p>For Her</p><div class="price">R300</div><button class="add" onclick="addToCart('Girls Tee Pink/Red',300,'girls.jpg')">ADD TO CART</button></div>
+</div>
+
+<div class="card">
+<img src="shop.jpg">
+<div class="card-body"><h3>Formal Shirt - White</h3><p>Shop Exclusive</p><div class="price">R400</div><button class="add" onclick="addToCart('Formal Shirt White',400,'shop.jpg')">ADD TO CART</button></div>
 </div>
 
 </div>
@@ -106,7 +132,7 @@ footer a{color:#fff}
 <img src="shop.jpg">
 <div>
 <h3>From The Shop, For The People</h3>
-<p>We don't just sell shirts. We are FROM Elukwatini. Visit us at Stand No. 105, Elukwatini, Chief Albert Luthuli, Mpumalanga.</p>
+<p>We are FROM Elukwatini. Visit us at Stand No. 105, Elukwatini, Chief Albert Luthuli, Mpumalanga.</p>
 <p><b>Open:</b> Mon - Sat<br><b>Pay:</b> EFT • Cash • Cash Send</p>
 </div>
 </div>
@@ -114,11 +140,6 @@ footer a{color:#fff}
 <div class="girls">
 <img src="hero.jpg">
 <div><h3>Worn In Elukwatini</h3><p>Tag @thegrooveinkomo to be featured</p></div>
-</div>
-
-<div class="section">
-<h2>How To Order</h2>
-<p class="sub">1. Add to cart &nbsp; 2. Checkout on WhatsApp &nbsp; 3. Send proof of payment &nbsp; 4. We deliver</p>
 </div>
 
 <footer>
@@ -130,18 +151,79 @@ footer a{color:#fff}
 </footer>
 
 <div class="cart-bar">
-<span id="cartText">🛒 Cart: 0 items</span>
-<button onclick="checkout()">Checkout on WhatsApp</button>
+<span id="cartText">🛒 Cart: 0 items • R0</span>
+<button onclick="openCart()">VIEW CART →</button>
+</div>
+
+<!-- CART PAGE -->
+<div class="cart-overlay" id="overlay" onclick="closeCart()"></div>
+<div class="cart-page" id="cartPage">
+<div class="cart-head"><b>🛒 YOUR CART</b><button onclick="closeCart()">X Close</button></div>
+<div id="cartItems"></div>
+<div id="cartFooter" style="display:none">
+<div class="cart-footer">
+<input class="input" id="custName" placeholder="Your Name (e.g. Thabo)">
+<input class="input" id="custAddress" placeholder="Your Address / Area in Elukwatini">
+<select class="input" id="payMethod"><option>EFT - Bank Transfer</option><option>Cash on Delivery</option><option>Cash Send</option></select>
+<div class="total-row"><span>Items:</span><span id="totalItems"></span></div>
+<div class="total-row"><span>Delivery (Elukwatini):</span><span>FREE</span></div>
+<div class="total-row big"><span>Total:</span><span id="totalPrice"></span></div>
+<button class="checkout-btn" onclick="checkout()">✅ Checkout on WhatsApp</button>
+<button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+</div>
+</div>
 </div>
 
 <script>
-let cart=[];
-function add(item){cart.push(item);document.getElementById('cartText').innerText='🛒 Cart: '+cart.length+' items';alert(item+' added!')}
-function checkout(){
-if(cart.length==0){alert('Cart is empty. Add something first!');return}
-let msg='Hi The Groove Inkomo! I want to order:%0A%0A'+cart.join('%0A')+'%0A%0AName:%0AAddress:';
-window.open('https://wa.me/27645276126?text='+msg,'_blank')
+let cart = JSON.parse(localStorage.getItem('grooveCart') || '[]');
+function save(){localStorage.setItem('grooveCart',JSON.stringify(cart));updateBar();}
+function addToCart(name,price,img){
+let found=cart.find(i=>i.name===name);
+if(found){found.qty++} else {cart.push({name,price,img,qty:1})}
+save();openCart();
 }
+function updateBar(){
+let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+let count=cart.reduce((s,i)=>s+i.qty,0);
+document.getElementById('cartText').innerText='🛒 Cart: '+count+' items • R'+total;
+renderCart();
+}
+function renderCart(){
+let box=document.getElementById('cartItems');
+let footer=document.getElementById('cartFooter');
+if(cart.length===0){
+box.innerHTML='<div class="cart-empty"><div>🛒</div><br><b>Your cart is empty</b><br><p>Add some Groove first!</p><br><button class="checkout-btn" style="background:#000" onclick="closeCart()">Continue Shopping</button></div>';
+footer.style.display='none';return;
+}
+footer.style.display='block';
+box.innerHTML=cart.map((item,idx)=>`
+<div class="cart-item">
+<img src="${item.img}">
+<div class="cart-item-info"><b>${item.name}</b><p>R${item.price} each</p>
+<div class="qty"><button onclick="changeQty(${idx},-1)">-</button><b>${item.qty}</b><button onclick="changeQty(${idx},1)">+</button></div>
+</div>
+<div><b>R${item.price*item.qty}</b><br><button class="remove" onclick="removeItem(${idx})">Remove</button></div>
+</div>`).join('');
+let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+let count=cart.reduce((s,i)=>s+i.qty,0);
+document.getElementById('totalItems').innerText=count+' items';
+document.getElementById('totalPrice').innerText='R'+total;
+}
+function changeQty(idx,delta){cart[idx].qty+=delta;if(cart[idx].qty<=0)cart.splice(idx,1);save();}
+function removeItem(idx){cart.splice(idx,1);save();}
+function clearCart(){cart=[];save();}
+function openCart(){renderCart();document.getElementById('cartPage').classList.add('open');document.getElementById('overlay').style.display='block';}
+function closeCart(){document.getElementById('cartPage').classList.remove('open');document.getElementById('overlay').style.display='none';}
+function checkout(){
+let name=document.getElementById('custName').value||'Customer';
+let addr=document.getElementById('custAddress').value||'No address given';
+let pay=document.getElementById('payMethod').value;
+if(cart.length===0){alert('Cart is empty');return}
+let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+let msg='Hi The Groove Inkomo! New Order:%0A%0A'+cart.map(i=>i.qty+'x '+i.name+' - R'+(i.price*i.qty)).join('%0A')+'%0A%0A*Total: R'+total+'*%0A%0AName: '+name+'%0AAddress: '+addr+'%0APayment: '+pay;
+window.open('https://wa.me/27645276126?text='+msg,'_blank');
+}
+updateBar();
 </script>
 </body>
 </html>
