@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE GROOVE INKOMO | Elukwatini Streetwear</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#111}
+header{background:#000;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{font-size:20px;letter-spacing:1px}
+header b span{color:#e11d2e}
+header a{color:#fff;text-decoration:none;font-size:13px;border:1px solid #fff;padding:6px 10px;border-radius:20px}
+.hero{position:relative;height:480px;overflow:hidden;background:#000}
+.hero img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.hero-text{position:absolute;bottom:20px;left:16px;right:16px;color:#fff}
+.hero-text h1{font-size:38px;line-height:1;text-transform:uppercase}
+.hero-text h1 span{color:#e11d2e}
+.hero-text p{margin:10px 0;font-size:14px}
+.btn{display:inline-block;background:#e11d2e;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px}
+.btn2{display:inline-block;background:#fff;color:#000;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px;margin-left:8px}
+.badge{background:#e11d2e;color:#fff;font-size:11px;padding:4px 8px;border-radius:20px;display:inline-block;margin-bottom:8px}
+.section{padding:24px 16px}
+.section h2{font-size:24px;margin-bottom:4px}
+.section p.sub{color:#666;font-size:13px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:12px}
+.card-body h3{font-size:14px}
+.card-body p{font-size:12px;color:#666;margin:4px 0}
+.price{font-weight:bold;font-size:16px}
+.price s{color:#999;font-size:12px}
+.add{width:100%;background:#000;color:#fff;border:none;padding:10px;border-radius:20px;margin-top:8px;font-weight:bold}
+.about{display:flex;gap:14px;background:#f8f8f8;border-radius:16px;overflow:hidden;margin:0 16px}
+.about img{width:45%;object-fit:cover}
+.about div{padding:16px 12px 16px 0}
+.about h3{font-size:18px}
+.about p{font-size:13px;color:#444;margin:8px 0;line-height:1.5}
+.girls{margin:16px;border-radius:16px;overflow:hidden;position:relative}
+.girls img{width:100%;height:280px;object-fit:cover;display:block}
+.girls div{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff}
+footer{background:#000;color:#fff;padding:24px 16px;text-align:center}
+footer a{color:#fff}
+.cart-bar{position:fixed;bottom:0;left:0;right:0;background:#000;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+.cart-bar button{background:#25D366;color:#fff;border:none;padding:10px 16px;border-radius:20px;font-weight:bold}
+</style>
+</head>
+<body>
+
+<header>
+<b>THE GROOVE <span>INKOMO</span></b>
+<a href="#shop">SHOP NOW</a>
+</header>
+
+<div class="hero">
+<img src="hero.jpg">
+<div class="hero-text">
+<span class="badge">🔥 FROM ELUKWATINI • FOR THE STREETS</span>
+<h1>WEAR THE<br><span>GROOVE</span></h1>
+<p>Real streetwear. Real people. Stand No. 105, Elukwatini.</p>
+<a class="btn" href="#shop">SHOP TEES FROM R280</a>
+<a class="btn2" href="#shop">VIEW CAPS R150</a>
+</div>
+</div>
+
+<div class="section" id="shop">
+<h2>Shop The Drop 🔥</h2>
+<p class="sub">Order on WhatsApp • EFT / Cash on Delivery • Delivery in Elukwatini</p>
+<div class="grid">
+
+<div class="card">
+<img src="black-bull.jpg">
+<div class="card-body"><h3>Big Bull Tee - Black</h3><p>Best Seller • 553 Likes on TikTok</p><div class="price">R400</div><button class="add" onclick="add('Big Bull Tee - Black - R400')">ADD TO CART</button></div>
+</div>
+
+<div class="card">
+<img src="tee-3.jpg">
+<div class="card-body"><h3>New Design Tee</h3><p>Navy / Black / White • Small Bull Logo</p><div class="price">R280 <s>R350</s></div><button class="add" onclick="add('New Design Tee - R280')">ADD TO CART</button></div>
+</div>
+
+<div class="card">
+<img src="golf.jpg">
+<div class="card-body"><h3>Golf T-Shirt - Premium</h3><p>Brown • All-Over Print • Limited</p><div class="price">R1200</div><button class="add" onclick="add('Golf T-Shirt Premium - R1200')">ADD TO CART</button></div>
+</div>
+
+<div class="card">
+<img src="caps.jpg">
+<div class="card-body"><h3>Groove Cap</h3><p>White / Red / Blue • Bull Logo</p><div class="price">R150</div><button class="add" onclick="add('Groove Cap - R150')">ADD TO CART</button></div>
+</div>
+
+<div class="card">
+<img src="purple.jpg">
+<div class="card-body"><h3>The Groove In Tee - Purple</h3><p>Worn in Elukwatini • Unisex</p><div class="price">R300</div><button class="add" onclick="add('Purple Tee - R300')">ADD TO CART</button></div>
+</div>
+
+<div class="card">
+<img src="girls.jpg">
+<div class="card-body"><h3>The Groove In Tee - Pink / Red</h3><p>For Her • R300</p><div class="price">R300</div><button class="add" onclick="add('Girls Tee Pink/Red - R300')">ADD TO CART</button></div>
+</div>
+
+</div>
+</div>
+
+<div class="about">
+<img src="shop.jpg">
+<div>
+<h3>From The Shop, For The People</h3>
+<p>We don't just sell shirts. We are FROM Elukwatini. Visit us at Stand No. 105, Elukwatini, Chief Albert Luthuli, Mpumalanga.</p>
+<p><b>Open:</b> Mon - Sat<br><b>Pay:</b> EFT • Cash • Cash Send</p>
+</div>
+</div>
+
+<div class="girls">
+<img src="hero.jpg">
+<div><h3>Worn In Elukwatini</h3><p>Tag @thegrooveinkomo to be featured</p></div>
+</div>
+
+<div class="section">
+<h2>How To Order</h2>
+<p class="sub">1. Add to cart &nbsp; 2. Checkout on WhatsApp &nbsp; 3. Send proof of payment &nbsp; 4. We deliver</p>
+</div>
+
+<footer>
+<b>THE GROOVE INKOMO</b><br><br>
+📍 Stand No. 105, Elukwatini<br>
+📧 thegrooveinkomo@gmail.com<br>
+📸 @thegrooveinkomo<br><br>
+<small>© 2026 The Groove Inkomo. All rights reserved.</small>
+</footer>
+
+<div class="cart-bar">
+<span id="cartText">🛒 Cart: 0 items</span>
+<button onclick="checkout()">Checkout on WhatsApp</button>
+</div>
+
+<script>
+let cart=[];
+function add(item){cart.push(item);document.getElementById('cartText').innerText='🛒 Cart: '+cart.length+' items';alert(item+' added!')}
+function checkout(){
+if(cart.length==0){alert('Cart is empty. Add something first!');return}
+let msg='Hi The Groove Inkomo! I want to order:%0A%0A'+cart.join('%0A')+'%0A%0AName:%0AAddress:';
+window.open('https://wa.me/27645276126?text='+msg,'_blank')
+}
+</script>
+</body>
+</html>
