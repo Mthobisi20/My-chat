@@ -229,7 +229,7 @@ let pay=document.getElementById('payMethod').value;
 if(cart.length===0){alert('Cart is empty');return}
 let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
 let msg='Hi The Groove Inkomo! New Order:%0A%0A'+cart.map(i=>i.qty+'x '+i.name+' - R'+(i.price*i.qty)).join('%0A')+'%0A%0A*Total: R'+total+' (FREE Delivery)*%0A%0AName: '+name+'%0AAddress: '+addr+'%0APayment: '+pay;
-window.open('https://wa.me/27645276126?text='+msg,'_blank');
+window.open('https://wa.me/27763150306?text='+msg,'_blank');
 }
 updateBar();
 </script>
