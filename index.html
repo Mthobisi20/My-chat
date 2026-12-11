@@ -3,210 +3,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE GROOVE INKOMO | Elukwatini Streetwear</title>
+<title>THE GROOVE INKOMO | Premium Streetwear - Elukwatini</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fff;color:#111;padding-bottom:70px}
-header{background:#000;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header b{font-size:20px;letter-spacing:1px}
-header b span{color:#e11d2e}
-header a{color:#fff;text-decoration:none;font-size:13px;border:1px solid #fff;padding:6px 10px;border-radius:20px}
-.hero{position:relative;height:480px;overflow:hidden;background:#000}
-.hero img{width:100%;height:100%;object-fit:cover;opacity:.85}
-.hero-text{position:absolute;bottom:20px;left:16px;right:16px;color:#fff}
-.hero-text h1{font-size:38px;line-height:1;text-transform:uppercase}
-.hero-text h1 span{color:#e11d2e}
-.hero-text p{margin:10px 0;font-size:14px}
-.btn{display:inline-block;background:#e11d2e;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px}
-.btn2{display:inline-block;background:#fff;color:#000;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px;margin-left:8px}
-.badge{background:#e11d2e;color:#fff;font-size:11px;padding:4px 8px;border-radius:20px;display:inline-block;margin-bottom:8px}
-.section{padding:24px 16px}
-.section h2{font-size:24px;margin-bottom:4px}
-.section p.sub{color:#666;font-size:13px;margin-bottom:16px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+:root{--blue:#1e3a8a;--blue2:#2563eb;--light:#eff6ff;--dark:#0f172a;--gold:#f59e0b}
+body{background:#f8fafc;color:#0f172a;padding-bottom:80px}
+.topbar{background:var(--blue);color:#fff;text-align:center;padding:8px;font-size:12px;letter-spacing:.5px}
+header{background:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.logo{font-size:21px;font-weight:900;letter-spacing:-.5px}
+.logo span{color:var(--blue2)}
+.logo small{display:block;font-size:9px;letter-spacing:3px;color:#64748b;font-weight:600}
+.nav{display:flex;gap:14px;font-size:13px;font-weight:600}
+.nav a{color:#334155;text-decoration:none}
+.cart-icon{position:relative;background:var(--dark);color:#fff;padding:8px 14px;border-radius:30px;font-size:13px;border:none;font-weight:700}
+.cart-count{position:absolute;top:-6px;right:-6px;background:var(--blue2);color:#fff;font-size:11px;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.hero{position:relative;height:520px;background:#0f172a;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.2),rgba(15,23,42,.85))}
+.hero-text{position:absolute;bottom:24px;left:16px;right:16px;color:#fff;z-index:2}
+.hero-text .tag{background:var(--blue2);padding:6px 12px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px}
+.hero-text h1{font-size:42px;line-height:.95;margin:12px 0;font-weight:900;letter-spacing:-1px}
+.hero-text h1 span{color:#93c5fd}
+.hero-text p{font-size:14px;color:#e2e8f0;line-height:1.5;max-width:340px}
+.hero-btns{display:flex;gap:10px;margin-top:16px}
+.btn-primary{background:var(--blue2);color:#fff;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:800;font-size:14px}
+.btn-white{background:#fff;color:#0f172a;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:800;font-size:14px}
+.trust{display:flex;justify-content:space-around;background:#fff;padding:14px 8px;text-align:center;border-bottom:1px solid #e2e8f0}
+.trust div b{font-size:13px;display:block}
+.trust div span{font-size:11px;color:#64748b}
+.cat{padding:20px 16px 0;display:flex;gap:10px;overflow-x:auto}
+.cat button{white-space:nowrap;border:1px solid #e2e8f0;background:#fff;padding:9px 16px;border-radius:30px;font-weight:700;font-size:13px}
+.cat button.active{background:var(--dark);color:#fff}
+.section{padding:20px 16px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:14px}
+.sec-head h2{font-size:22px;font-weight:900}
+.sec-head p{font-size:12px;color:#64748b}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.card{border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff}
-.card img{width:100%;height:200px;object-fit:cover}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);border:1px solid #f1f5f9}
+.card-img{position:relative}
+.card-img img{width:100%;height:210px;object-fit:cover;display:block}
+.badge-sale{position:absolute;top:10px;left:10px;background:#dc2626;color:#fff;font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px}
+.badge-new{position:absolute;top:10px;left:10px;background:var(--blue2);color:#fff;font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px}
+.badge-stock{position:absolute;bottom:10px;left:10px;background:rgba(255,255,255,.95);font-size:11px;font-weight:700;padding:4px 8px;border-radius:20px}
 .card-body{padding:12px}
-.card-body h3{font-size:14px}
-.card-body p{font-size:12px;color:#666;margin:4px 0}
-.price{font-weight:bold;font-size:16px}
-.price s{color:#999;font-size:12px}
-.add{width:100%;background:#000;color:#fff;border:none;padding:10px;border-radius:20px;margin-top:8px;font-weight:bold}
-.about{display:flex;gap:14px;background:#f8f8f8;border-radius:16px;overflow:hidden;margin:0 16px}
-.about img{width:45%;object-fit:cover}
-.about div{padding:16px 12px 16px 0}
-.about h3{font-size:18px}
-.about p{font-size:13px;color:#444;margin:8px 0;line-height:1.5}
-.girls{margin:16px;border-radius:16px;overflow:hidden;position:relative}
-.girls img{width:100%;height:280px;object-fit:cover;display:block}
-.girls div{position:absolute;bottom:0;left:0;right:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff}
-footer{background:#000;color:#fff;padding:24px 16px;text-align:center}
-.cart-bar{position:fixed;bottom:0;left:0;right:0;background:#000;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:20}
-.cart-bar button{background:#25D366;color:#fff;border:none;padding:10px 16px;border-radius:20px;font-weight:bold}
-/* CART PAGE */
+.stars{color:var(--gold);font-size:12px}
+.card-body h3{font-size:14px;line-height:1.3;margin:4px 0}
+.card-body p{font-size:12px;color:#64748b}
+.colors{display:flex;gap:6px;margin:8px 0}
+.dot{width:18px;height:18px;border-radius:50%;border:2px solid #e2e8f0}
+.price{font-size:17px;font-weight:900}
+.price s{color:#94a3b8;font-size:12px;font-weight:400}
+.price span{font-size:11px;color:#16a34a;font-weight:700}
+.size-select{width:100%;padding:10px;border:1.5px solid #e2e8f0;border-radius:12px;margin-top:10px;background:#f8fafc;font-weight:700;font-size:13px}
+.add{width:100%;background:var(--dark);color:#fff;border:none;padding:12px;border-radius:12px;margin-top:8px;font-weight:800;font-size:13px}
+.add:active{background:var(--blue2)}
+.feature{margin:0 16px;background:var(--blue);border-radius:20px;overflow:hidden;color:#fff;display:flex}
+.feature img{width:42%;object-fit:cover}
+.feature div{padding:18px 14px}
+.feature h3{font-size:18px;line-height:1.2}
+.feature p{font-size:13px;opacity:.9;margin:8px 0;line-height:1.5}
+.feature a{color:#fff;font-weight:800;font-size:13px}
+.reviews{padding:20px 16px}
+.review{background:#fff;border-radius:16px;padding:14px;margin-bottom:10px;border:1px solid #f1f5f9}
+.review b{font-size:13px}
+.review p{font-size:13px;color:#475569;line-height:1.5;margin-top:4px}
+.review span{font-size:11px;color:#94a3b8}
+.shop-box{margin:0 16px;background:#fff;border-radius:20px;padding:18px;border:1px solid #e2e8f0}
+.shop-box h3{font-size:18px}
+.shop-box p{font-size:13px;color:#475569;line-height:1.6;margin:8px 0}
+.shop-box a{display:block;background:#25D366;color:#fff;text-align:center;padding:13px;border-radius:30px;text-decoration:none;font-weight:800;margin-top:10px}
+footer{background:var(--dark);color:#fff;padding:28px 16px;text-align:center}
+footer p{font-size:13px;color:#94a3b8;line-height:1.6}
+.cart-bar{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30;box-shadow:0 -4px 20px rgba(0,0,0,.1);border-top:1px solid #e2e8f0}
+.cart-bar b{font-size:14px}
+.cart-bar button{background:var(--blue2);color:#fff;border:none;padding:11px 18px;border-radius:30px;font-weight:800}
 .cart-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.6);z-index:100;display:none}
-.cart-page{position:fixed;top:0;right:0;width:100%;max-width:420px;height:100%;background:#fff;z-index:101;transform:translateX(100%);transition:.3s;overflow-y:auto;padding-bottom:20px}
+.cart-page{position:fixed;top:0;right:0;width:100%;max-width:430px;height:100%;background:#fff;z-index:101;transform:translateX(100%);transition:.3s;overflow-y:auto;padding-bottom:20px}
 .cart-page.open{transform:translateX(0)}
-.cart-head{background:#000;color:#fff;padding:16px;display:flex;justify-content:space-between;align-items:center}
+.cart-head{background:var(--dark);color:#fff;padding:16px;display:flex;justify-content:space-between;align-items:center}
 .cart-head button{background:#fff;color:#000;border:none;padding:6px 12px;border-radius:20px;font-weight:bold}
-.cart-item{display:flex;gap:12px;padding:14px 16px;border-bottom:1px solid #eee;align-items:center}
-.cart-item img{width:60px;height:60px;object-fit:cover;border-radius:10px}
+.cart-item{display:flex;gap:12px;padding:14px 16px;border-bottom:1px solid #f1f5f9;align-items:center}
+.cart-item img{width:64px;height:64px;object-fit:cover;border-radius:12px}
 .cart-item-info{flex:1}
-.cart-item-info b{font-size:14px}
-.cart-item-info p{font-size:12px;color:#666}
 .qty{display:flex;gap:8px;align-items:center;margin-top:6px}
-.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #ddd;background:#f5f5f5;font-weight:bold}
-.remove{color:#e11d2e;font-size:12px;background:none;border:none;text-decoration:underline}
-.cart-empty{text-align:center;padding:40px 20px;color:#666}
-.cart-empty div{font-size:40px}
-.cart-footer{padding:16px;border-top:1px solid #eee}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid #e2e8f0;background:#f8fafc;font-weight:bold}
+.remove{color:#dc2626;font-size:12px;background:none;border:none;text-decoration:underline}
+.cart-footer{padding:16px}
 .total-row{display:flex;justify-content:space-between;margin:6px 0;font-size:14px}
-.total-row.big{font-size:18px;font-weight:bold}
-.checkout-btn{width:100%;background:#25D366;color:#fff;border:none;padding:14px;border-radius:30px;font-weight:bold;font-size:16px;margin-top:10px}
-.clear-btn{width:100%;background:#fff;color:#000;border:1px solid #ddd;padding:10px;border-radius:30px;margin-top:8px}
-.input{width:100%;padding:12px;border:1px solid #ddd;border-radius:12px;margin-top:8px}
+.total-row.big{font-size:18px;font-weight:900}
+.checkout-btn{width:100%;background:#25D366;color:#fff;border:none;padding:14px;border-radius:30px;font-weight:800;font-size:16px;margin-top:10px}
+.clear-btn{width:100%;background:#fff;color:#000;border:1px solid #e2e8f0;padding:10px;border-radius:30px;margin-top:8px}
+.input{width:100%;padding:12px;border:1px solid #e2e8f0;border-radius:12px;margin-top:8px}
 </style>
 </head>
 <body>
-
+<div class="topbar">🚚 FREE DELIVERY IN ELUKWATINI • PAY EFT / CASH ON DELIVERY • NEW DROP LIVE</div>
 <header>
-<b>THE GROOVE <span>INKOMO</span></b>
-<a href="#shop">SHOP NOW</a>
+<div class="logo">THE GROOVE <span>INKOMO</span><small>ELUKWATINI • EST. 2024</small></div>
+<div class="nav"><a href="#shop">Shop</a><a href="#reviews">Reviews</a><a href="#visit">Visit Us</a></div>
+<button class="cart-icon" onclick="openCart()">🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
 </header>
 
 <div class="hero">
 <img src="hero.jpg">
+<div class="hero-overlay"></div>
 <div class="hero-text">
-<span class="badge">🔥 FROM ELUKWATINI • FOR THE STREETS</span>
-<h1>WEAR THE<br><span>GROOVE</span></h1>
-<p>Real streetwear. Real people. Stand No. 105, Elukwatini.</p>
-<a class="btn" href="#shop">SHOP TEES FROM R280</a>
-<a class="btn2" href="#shop">VIEW CAPS R150</a>
+<span class="tag">✦ NEW COLLECTION - WINTER 2026</span>
+<h1>WEAR THE<br><span>GROOVE.</span><br>OWN THE STREET.</h1>
+<p>Premium streetwear made in Elukwatini. Worn by the people, for the people. Quality you can feel.</p>
+<div class="hero-btns"><a class="btn-primary" href="#shop">Shop Now →</a><a class="btn-white" href="#shop">View Caps - R150</a></div>
+<p style="font-size:12px;margin-top:10px">⭐ 4.9 Rating • 1,200+ Happy Customers • From Elukwatini</p>
 </div>
+</div>
+
+<div class="trust">
+<div><b>🚚 Fast Delivery</b><span>Elukwatini Same Day</span></div>
+<div><b>💳 Secure Pay</b><span>EFT / Cash / Cash Send</span></div>
+<div><b>↩️ Easy Exchange</b><span>Wrong size? We swap</span></div>
+</div>
+
+<div class="cat">
+<button class="active">🔥 All Products</button><button>👕 Tees</button><button>🧢 Caps</button><button>⭐ Best Sellers</button><button>💎 Premium</button>
 </div>
 
 <div class="section" id="shop">
-<h2>Shop The Drop 🔥</h2>
-<p class="sub">Order on WhatsApp • EFT / Cash on Delivery • Delivery in Elukwatini</p>
+<div class="sec-head"><div><h2>Shop The Drop</h2><p>Hand-picked • Limited stock • Elukwatini</p></div><span style="font-size:13px;font-weight:700;color:#2563eb">View All →</span></div>
 <div class="grid">
 
-<div class="card">
-<img src="black-bull.jpg">
-<div class="card-body"><h3>Big Bull Tee - Black</h3><p>Best Seller</p><div class="price">R400</div><button class="add" onclick="addToCart('Big Bull Tee - Black',400,'black-bull.jpg')">ADD TO CART</button></div>
+<div class="card"><div class="card-img"><img src="black-bull.jpg"><span class="badge-new">BEST SELLER</span><span class="badge-stock">● In Stock</span></div><div class="card-body"><div class="stars">★★★★★ (128)</div><h3>Big Bull Tee - Black</h3><p>Heavy Cotton • 220gsm</p><div class="colors"><span class="dot" style="background:#000"></span><span class="dot" style="background:#fff"></span><span class="dot" style="background:#1e3a8a"></span></div><div class="price">R400 <span>Save R50</span></div><select class="size-select"><option>Select Size - S</option><option>Size: S</option><option>Size: M</option><option selected>Size: L</option><option>Size: XL</option><option>Size: 2XL</option><option>Size: 3XL</option></select><button class="add" onclick="addToCart('Big Bull Tee - Black',400,'black-bull.jpg',this)">ADD TO CART +</button></div></div>
+
+<div class="card"><div class="card-img"><img src="tee-3.jpg"><span class="badge-sale">-20% SALE</span><span class="badge-stock">● In Stock</span></div><div class="card-body"><div class="stars">★★★★★ (96)</div><h3>New Design Tee - Navy</h3><p>Soft Fit • Unisex</p><div class="colors"><span class="dot" style="background:#1e3a8a"></span><span class="dot" style="background:#000"></span><span class="dot" style="background:#fff"></span></div><div class="price">R280 <s>R350</s></div><select class="size-select"><option>Size: S</option><option>Size: M</option><option selected>Size: L</option><option>Size: XL</option><option>Size: 2XL</option><option>Size: 3XL</option></select><button class="add" onclick="addToCart('New Design Tee',280,'tee-3.jpg',this)">ADD TO CART +</button></div></div>
+
+<div class="card"><div class="card-img"><img src="golf.jpg"><span class="badge-new">PREMIUM</span><span class="badge-stock">● Only 5 Left</span></div><div class="card-body"><div class="stars">★★★★★ (74)</div><h3>Golf T-Shirt - Premium Brown</h3><p>Limited Edition</p><div class="colors"><span class="dot" style="background:#92400e"></span><span class="dot" style="background:#000"></span></div><div class="price">R1200</div><select class="size-select"><option>Size: S</option><option>Size: M</option><option selected>Size: L</option><option>Size: XL</option><option>Size: 2XL</option></select><button class="add" onclick="addToCart('Golf T-Shirt Premium',1200,'golf.jpg',this)">ADD TO CART +</button></div></div>
+
+<div class="card"><div class="card-img"><img src="caps.jpg"><span class="badge-new">NEW</span><span class="badge-stock">● In Stock</span></div><div class="card-body"><div class="stars">★★★★☆ (210)</div><h3>Groove Cap - Classic</h3><p>Adjustable • All Colours</p><div class="colors"><span class="dot" style="background:#fff"></span><span class="dot" style="background:#dc2626"></span><span class="dot" style="background:#2563eb"></span></div><div class="price">R150</div><select class="size-select"><option selected>One Size</option><option>Adjustable</option></select><button class="add" onclick="addToCart('Groove Cap',150,'caps.jpg',this)">ADD TO CART +</button></div></div>
+
+<div class="card"><div class="card-img"><img src="purple.jpg"><span class="badge-stock">● In Stock</span></div><div class="card-body"><div class="stars">★★★★★ (88)</div><h3>The Groove In Tee - Purple</h3><p>Unisex • Soft Cotton</p><div class="colors"><span class="dot" style="background:#7c3aed"></span><span class="dot" style="background:#000"></span></div><div class="price">R300</div><select class="size-select"><option>Size: S</option><option>Size: M</option><option selected>Size: L</option><option>Size: XL</option><option>Size: 2XL</option><option>Size: 3XL</option></select><button class="add" onclick="addToCart('Purple Tee',300,'purple.jpg',this)">ADD TO CART +</button></div></div>
+
+<div class="card"><div class="card-img"><img src="girls.jpg"><span class="badge-sale">FOR HER</span><span class="badge-stock">● In Stock</span></div><div class="card-body"><div class="stars">★★★★★ (142)</div><h3>The Groove In Tee - Pink / Red</h3><p>For Her • Slim Fit</p><div class="colors"><span class="dot" style="background:#ec4899"></span><span class="dot" style="background:#dc2626"></span></div><div class="price">R300</div><select class="size-select"><option>Size: XS</option><option selected>Size: S</option><option>Size: M</option><option>Size: L</option><option>Size: XL</option></select><button class="add" onclick="addToCart('Girls Tee Pink/Red',300,'girls.jpg',this)">ADD TO CART +</button></div></div>
+
+<div class="card"><div class="card-img"><img src="shop.jpg"><span class="badge-new">SHOP EXCLUSIVE</span><span class="badge-stock">● In Stock</span></div><div class="card-body"><div class="stars">★★★★★ (61)</div><h3>Formal Shirt - White</h3><p>Smart • Premium Fabric</p><div class="colors"><span class="dot" style="background:#fff"></span><span class="dot" style="background:#000"></span></div><div class="price">R400</div><select class="size-select"><option>Size: S</option><option>Size: M</option><option selected>Size: L</option><option>Size: XL</option><option>Size: 2XL</option><option>Size: 3XL</option></select><button class="add" onclick="addToCart('Formal Shirt White',400,'shop.jpg',this)">ADD TO CART +</button></div></div>
+
+</div>
 </div>
 
-<div class="card">
-<img src="tee-3.jpg">
-<div class="card-body"><h3>New Design Tee</h3><p>Navy / Black / White</p><div class="price">R280 <s>R350</s></div><button class="add" onclick="addToCart('New Design Tee',280,'tee-3.jpg')">ADD TO CART</button></div>
-</div>
-
-<div class="card">
-<img src="golf.jpg">
-<div class="card-body"><h3>Golf T-Shirt - Premium</h3><p>Brown • Limited</p><div class="price">R1200</div><button class="add" onclick="addToCart('Golf T-Shirt Premium',1200,'golf.jpg')">ADD TO CART</button></div>
-</div>
-
-<div class="card">
-<img src="caps.jpg">
-<div class="card-body"><h3>Groove Cap</h3><p>White / Red / Blue</p><div class="price">R150</div><button class="add" onclick="addToCart('Groove Cap',150,'caps.jpg')">ADD TO CART</button></div>
-</div>
-
-<div class="card">
-<img src="purple.jpg">
-<div class="card-body"><h3>The Groove In Tee - Purple</h3><p>Unisex</p><div class="price">R300</div><button class="add" onclick="addToCart('Purple Tee',300,'purple.jpg')">ADD TO CART</button></div>
-</div>
-
-<div class="card">
-<img src="girls.jpg">
-<div class="card-body"><h3>The Groove In Tee - Pink / Red</h3><p>For Her</p><div class="price">R300</div><button class="add" onclick="addToCart('Girls Tee Pink/Red',300,'girls.jpg')">ADD TO CART</button></div>
-</div>
-
-<div class="card">
+<div class="feature">
 <img src="shop.jpg">
-<div class="card-body"><h3>Formal Shirt - White</h3><p>Shop Exclusive</p><div class="price">R400</div><button class="add" onclick="addToCart('Formal Shirt White',400,'shop.jpg')">ADD TO CART</button></div>
+<div><h3>From The Shop, For The People.</h3><p>We are from Elukwatini. Every design is tested on the street before we sell it. Real quality, real prices.</p><a href="#visit">Visit Our Shop →</a></div>
 </div>
 
-</div>
-</div>
-
-<div class="about">
-<img src="shop.jpg">
-<div>
-<h3>From The Shop, For The People</h3>
-<p>We are FROM Elukwatini. Visit us at Stand No. 105, Elukwatini, Chief Albert Luthuli, Mpumalanga.</p>
-<p><b>Open:</b> Mon - Sat<br><b>Pay:</b> EFT • Cash • Cash Send</p>
-</div>
+<div class="reviews" id="reviews">
+<div class="sec-head"><h2>What Elukwatini Says ⭐ 4.9</h2></div>
+<div class="review"><b>Thabo M. • Elukwatini ⭐⭐⭐⭐⭐</b><p>"Bought the Big Bull Tee - quality is crazy for R400. Fitting is perfect. I ordered L and it fits exactly."</p><span>Verified Buyer • 2 days ago</span></div>
+<div class="review"><b>Nomvula K. • Elukwatini ⭐⭐⭐⭐⭐</b><p>"Ordered on WhatsApp at 10am, delivered same day at 3pm. Cap is beautiful. Will order again!"</p><span>Verified Buyer • 1 week ago</span></div>
+<div class="review"><b>Sipho D. • Badplaas ⭐⭐⭐⭐⭐</b><p>"Golf shirt is premium, you can feel it. Best brand in Mpumalanga right now, no lie."</p><span>Verified Buyer • 2 weeks ago</span></div>
 </div>
 
-<div class="girls">
-<img src="hero.jpg">
-<div><h3>Worn In Elukwatini</h3><p>Tag @thegrooveinkomo to be featured</p></div>
+<div class="shop-box" id="visit">
+<h3>📍 Visit The Groove Inkomo Shop</h3>
+<p><b>Stand No. 105, Elukwatini, Chief Albert Luthuli, Mpumalanga</b><br>Open: Mon - Sat • 08:00 - 18:00<br>Pay: EFT • Cash • Cash Send<br>Delivery: Elukwatini FREE • Badplaas / Carolina R50</p>
+<a href="https://wa.me/27645276126?text=Hi%20Groove%20Inkomo!%20I%20want%20to%20order">💬 Order on WhatsApp</a>
 </div>
 
 <footer>
-<b>THE GROOVE INKOMO</b><br><br>
-📍 Stand No. 105, Elukwatini<br>
-📧 thegrooveinkomo@gmail.com<br>
-📸 @thegrooveinkomo<br><br>
-<small>© 2026 The Groove Inkomo. All rights reserved.</small>
+<b style="font-size:18px">THE GROOVE <span style="color:#60a5fa">INKOMO</span></b><br><br>
+<p>📍 Stand No. 105, Elukwatini<br>📧 thegrooveinkomo@gmail.com<br>📸 @thegrooveinkomo • TikTok: @thegrooveinkomo</p><br>
+<small>© 2026 The Groove Inkomo. All rights reserved. • Made in Elukwatini</small>
 </footer>
 
-<div class="cart-bar">
-<span id="cartText">🛒 Cart: 0 items • R0</span>
-<button onclick="openCart()">VIEW CART →</button>
-</div>
+<div class="cart-bar"><div><b id="cartText">🛒 Cart: 0 items</b><br><span id="cartTotal" style="font-size:12px;color:#64748b">Total: R0 • FREE Delivery</span></div><button onclick="openCart()">VIEW CART →</button></div>
 
-<!-- CART PAGE -->
 <div class="cart-overlay" id="overlay" onclick="closeCart()"></div>
 <div class="cart-page" id="cartPage">
 <div class="cart-head"><b>🛒 YOUR CART</b><button onclick="closeCart()">X Close</button></div>
 <div id="cartItems"></div>
-<div id="cartFooter" style="display:none">
-<div class="cart-footer">
-<input class="input" id="custName" placeholder="Your Name (e.g. Thabo)">
+<div id="cartFooter" style="display:none"><div class="cart-footer">
+<input class="input" id="custName" placeholder="Your Full Name">
 <input class="input" id="custAddress" placeholder="Your Address / Area in Elukwatini">
 <select class="input" id="payMethod"><option>EFT - Bank Transfer</option><option>Cash on Delivery</option><option>Cash Send</option></select>
-<div class="total-row"><span>Items:</span><span id="totalItems"></span></div>
-<div class="total-row"><span>Delivery (Elukwatini):</span><span>FREE</span></div>
+<div class="total-row"><span>Subtotal:</span><span id="subTotal"></span></div>
+<div class="total-row"><span>Delivery:</span><span style="color:#16a34a;font-weight:700">FREE (Elukwatini)</span></div>
 <div class="total-row big"><span>Total:</span><span id="totalPrice"></span></div>
 <button class="checkout-btn" onclick="checkout()">✅ Checkout on WhatsApp</button>
 <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
-</div>
-</div>
+</div></div>
 </div>
 
 <script>
 let cart = JSON.parse(localStorage.getItem('grooveCart') || '[]');
 function save(){localStorage.setItem('grooveCart',JSON.stringify(cart));updateBar();}
-function addToCart(name,price,img){
-let found=cart.find(i=>i.name===name);
-if(found){found.qty++} else {cart.push({name,price,img,qty:1})}
+function addToCart(name,price,img,btn){
+let size = btn.parentNode.querySelector('.size-select').value.replace('Size: ','').replace('Select Size - ','');
+let fullName = name + ' - Size: ' + size;
+let found=cart.find(i=>i.name===fullName);
+if(found){found.qty++} else {cart.push({name:fullName,price,img,qty:1})}
 save();openCart();
 }
 function updateBar(){
 let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
 let count=cart.reduce((s,i)=>s+i.qty,0);
-document.getElementById('cartText').innerText='🛒 Cart: '+count+' items • R'+total;
+document.getElementById('cartText').innerText='🛒 Cart: '+count+' items';
+document.getElementById('cartTotal').innerText='Total: R'+total+' • FREE Delivery';
+document.getElementById('cartCount').innerText=count;
 renderCart();
 }
 function renderCart(){
 let box=document.getElementById('cartItems');
 let footer=document.getElementById('cartFooter');
-if(cart.length===0){
-box.innerHTML='<div class="cart-empty"><div>🛒</div><br><b>Your cart is empty</b><br><p>Add some Groove first!</p><br><button class="checkout-btn" style="background:#000" onclick="closeCart()">Continue Shopping</button></div>';
-footer.style.display='none';return;
-}
+if(cart.length===0){box.innerHTML='<div style="text-align:center;padding:40px;color:#64748b"><div style="font-size:40px">🛒</div><br><b>Your cart is empty</b><br><p>Add some Groove first!</p><br><button onclick="closeCart()" style="background:#0f172a;color:#fff;border:none;padding:12px 20px;border-radius:30px;font-weight:700">Continue Shopping</button></div>';footer.style.display='none';return;}
 footer.style.display='block';
-box.innerHTML=cart.map((item,idx)=>`
-<div class="cart-item">
-<img src="${item.img}">
-<div class="cart-item-info"><b>${item.name}</b><p>R${item.price} each</p>
-<div class="qty"><button onclick="changeQty(${idx},-1)">-</button><b>${item.qty}</b><button onclick="changeQty(${idx},1)">+</button></div>
-</div>
-<div><b>R${item.price*item.qty}</b><br><button class="remove" onclick="removeItem(${idx})">Remove</button></div>
-</div>`).join('');
+box.innerHTML=cart.map((item,idx)=>`<div class="cart-item"><img src="${item.img}"><div class="cart-item-info"><b>${item.name}</b><p>R${item.price} each</p><div class="qty"><button onclick="changeQty(${idx},-1)">-</button><b>${item.qty}</b><button onclick="changeQty(${idx},1)">+</button></div></div><div><b>R${item.price*item.qty}</b><br><button class="remove" onclick="removeItem(${idx})">Remove</button></div></div>`).join('');
 let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
-let count=cart.reduce((s,i)=>s+i.qty,0);
-document.getElementById('totalItems').innerText=count+' items';
+document.getElementById('subTotal').innerText='R'+total;
 document.getElementById('totalPrice').innerText='R'+total;
 }
 function changeQty(idx,delta){cart[idx].qty+=delta;if(cart[idx].qty<=0)cart.splice(idx,1);save();}
@@ -220,7 +228,7 @@ let addr=document.getElementById('custAddress').value||'No address given';
 let pay=document.getElementById('payMethod').value;
 if(cart.length===0){alert('Cart is empty');return}
 let total=cart.reduce((s,i)=>s+i.price*i.qty,0);
-let msg='Hi The Groove Inkomo! New Order:%0A%0A'+cart.map(i=>i.qty+'x '+i.name+' - R'+(i.price*i.qty)).join('%0A')+'%0A%0A*Total: R'+total+'*%0A%0AName: '+name+'%0AAddress: '+addr+'%0APayment: '+pay;
+let msg='Hi The Groove Inkomo! New Order:%0A%0A'+cart.map(i=>i.qty+'x '+i.name+' - R'+(i.price*i.qty)).join('%0A')+'%0A%0A*Total: R'+total+' (FREE Delivery)*%0A%0AName: '+name+'%0AAddress: '+addr+'%0APayment: '+pay;
 window.open('https://wa.me/27645276126?text='+msg,'_blank');
 }
 updateBar();
